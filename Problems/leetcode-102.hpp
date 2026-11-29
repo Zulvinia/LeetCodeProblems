@@ -4,7 +4,7 @@
 #include <queue>
 #include <map>
 #include "../Utilities/TreeNode.hpp"
-#include "../Utilities/Vectors.hpp"
+#include "../Utilities/Vector.hpp"
 
 using namespace std;
 using namespace Utils::TreeNode;
